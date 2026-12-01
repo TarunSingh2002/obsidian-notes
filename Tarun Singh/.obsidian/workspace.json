@@ -4,35 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "0c08ff97f3f2eee4",
+        "id": "1b6348471ce671f9",
         "type": "tabs",
         "children": [
           {
-            "id": "b3a39c3cef1a5ca1",
+            "id": "1575cd313eb4b991",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AI-Engineer/LangGraph/Tool Calling.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Tool Calling"
-            }
-          },
-          {
-            "id": "53508a77caf9b4b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AI-Engineer/LangChain/Tools.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Tools"
+              "title": "New tab"
             }
           }
         ]
@@ -130,7 +112,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "AI-Engineer/LangGraph/Tool Calling.md",
+                "file": "AI-Engineer/LLM EVAL/04 - Multiple Eval Pipelines.md",
                 "linksCollapsed": true,
                 "unlinkedCollapsed": true
               },
@@ -173,7 +155,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AI-Engineer/LangGraph/Tool Calling.md",
+                "file": "AI-Engineer/LLM EVAL/04 - Multiple Eval Pipelines.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,13 +183,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "b3a39c3cef1a5ca1",
+  "active": "1575cd313eb4b991",
   "lastOpenFiles": [
+    "AI-Engineer/MCP/02 - The What (MCP Architecture).md",
+    "AI-Engineer/MCP/03 - MCP Lifecycle.md",
+    "AI-Engineer/MCP/04 - Build a Local MCP Server (FastMCP).md",
+    "AI-Engineer/MCP/04 - Using MCP Servers in Claude Desktop.md",
+    "AI-Engineer/MCP/05 - Build a Local MCP Server (FastMCP).md.tmp.20160.d7f52482ee8c",
+    "AI-Engineer/LLM EVAL/04 - Multiple Eval Pipelines.md",
+    "AI-Engineer/LLM EVAL/02 - LLM App Eval Workflow.md",
+    "AI-Engineer/LLM EVAL/01 - Intro.md",
+    "AI-Engineer/LLM EVAL/01 - Why LLM Evals Matter.md",
+    "LLM Fine Tuning/LLM Fine Tuning.md",
+    "LLM Fine Tuning",
+    "AI-Engineer/MCP/01 - The Why (Why MCP).md",
+    "AI-Engineer/MCP/01 - The Trailer (AI Newsletter with MCP).md",
+    "AI-Engineer/MCP/04 - MCP Lifecycle.md.tmp.23668.b138d3abb7f0",
+    "AI-Engineer/MCP/02 - The Why (Why MCP).md.tmp.23668.00df63370b6f",
+    "AI-Engineer/LangGraph/MCP Client.md",
+    "AI-Engineer/MCP",
+    "AI-Engineer/LangGraph/Tool Calling.md",
+    "AI-Engineer/LangGraph/MCP Client.md.tmp.23668.41ae81c5be92",
     "AI-Engineer/LangChain/Tools.md",
     "AI-Engineer/LangChain/Text-Splitters.md",
     "AI-Engineer/LangChain/seduH3u3x",
     "AI-Engineer/LangChain/Vector-Stores.md",
-    "AI-Engineer/LangGraph/Tool Calling.md",
     "AI-Engineer/LLM EVAL/06 - Offline vs Online Evals.md",
     "AI-Engineer/Google ADK",
     "AI-Engineer/LangGraph/Google ADK.md",
@@ -218,31 +218,12 @@
     "AI-Engineer/Advance-RAG/15 - Multi Modal RAG.md",
     "AI-Engineer/Advance-RAG/14 - Graph RAG.md",
     "AI-Engineer/Advance-RAG/13 - Agentic RAG.md",
-    "AI-Engineer/Advance-RAG/12 - Self RAG.md",
-    "AI-Engineer/Advance-RAG/11 - Corrective RAG (CRAG).md",
-    "AI-Engineer/Advance-RAG/10 - HyDE.md",
-    "AI-Engineer/Advance-RAG/09 - RAG Fusion.md",
-    "AI-Engineer/Advance-RAG/08 - Re-Ranking.md",
-    "AI-Engineer/Advance-RAG/07 - Advanced Retrievers.md",
-    "AI-Engineer/Advance-RAG/06 - Retrievers.md",
-    "AI-Engineer/Advance-RAG/05 - Vector Stores.md",
-    "AI-Engineer/Advance-RAG/04 - Embedding Models.md",
-    "AI-Engineer/Advance-RAG/03 - Text Splitters.md",
-    "AI-Engineer/Advance-RAG/02 - Document Loaders.md",
-    "AI-Engineer/Advance-RAG/01 - Introduction to RAG.md",
     "AI-Engineer/Advance-RAG",
-    "AI-Engineer/LLM EVAL/07 - Model Evals & 8 Core Capabilities.md",
     "AI-Engineer/LLM EVAL/14 - Testing the Generator & RAG Triad.md.tmp.9224.45a696064533",
-    "AI-Engineer/LLM EVAL",
-    "AI-Engineer/LangGraph/Tarun_Singh.pdf",
-    "AI-Engineer/LangGraph/Unconfirmed 91770.crdownload",
-    "AI-Engineer/LangGraph/Persistence in LangGraph  Time Travel in LangGraph  CampusX.txt",
-    "AI-Engineer/LangGraph/Unconfirmed 231182.crdownload",
     "Attachments/NLP - imdb review dataset.png",
     "Attachments/NLP - bag of words example.png",
     "Attachments/NLP - ohe D1.png",
     "Attachments/NLP - ohe vocabulary.png",
-    "Untitled 1",
     "Attachments/Docker - working.png",
     "Attachments/Numpy - linspace.png",
     "Attachments/Numpy - fancy indexing rows.png",

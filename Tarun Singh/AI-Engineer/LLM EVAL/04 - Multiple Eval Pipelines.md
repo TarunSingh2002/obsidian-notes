@@ -6,7 +6,6 @@ tags:
 
 # 04 - Why an AI App Needs Multiple Eval Pipelines
 
-> Video: https://www.youtube.com/watch?v=DcZ-XCk-O_M
 > One LLM app → **many eval pipelines** (99.99% of the time). There are 2 reasons: **multiple failure points** and **multiple risk categories**.
 
 ## Reason 1: Multiple failure points

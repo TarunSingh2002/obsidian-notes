@@ -4,18 +4,23 @@ tags:
   - llm-eval
 ---
 
-# 02 - What are LLM Evals? Model Evals vs Application Evals
-
-> Video: https://www.youtube.com/watch?v=cNF_MO82Qew
+## Vibe testing (what most of us do)
+- **Vibe testing** = casually try the app with a few prompts and judge it **by feel**.
+  - "I asked 5-10 questions, the answers looked good, so it works."
+- Problems:
+  - **Informal** (no metrics)
+  - **Subjective** (based on feel)
+  - **Not repeatable** (next version can't be tested the same way)
+- OK for personal projects. **Never** for production.
 
 ## Definition
 > **LLM Evals** = **systematic, repeatable tests** used to judge an **LLM** or an **LLM-powered system** against **clear criteria**.
 
-| Property        | Meaning                                                                                       |
-| --------------- | --------------------------------------------------------------------------------------------- |
-| **Systematic**  | not vibe testing. Build a proper **dataset** that covers edge cases (e.g. take 100 real user chats from the CampusX chatbot) |
-| **Repeatable**  | change the prompt / model / retriever / chunking → run the **same tests** again → compare v1 vs v2 |
-| **Clear criteria** | decide what "good" means. CampusX chatbot: correct, simple explanation, from our own course content, safe (no abuse/scary tone) |
+| Property           | Meaning                                                                                                                      |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| **Systematic**     | not vibe testing. Build a proper **dataset** that covers edge cases (e.g. take 100 real user chats from the CampusX chatbot) |
+| **Repeatable**     | change the prompt / model / retriever / chunking → run the **same tests** again → compare v1 vs v2                           |
+| **Clear criteria** | decide what "good" means.                                                                                                    |
 
 ## Eval ≠ metric
 - Coming from ML, you may think eval = a metric (accuracy, precision, recall). **Wrong.**
@@ -58,20 +63,3 @@ tags:
 | Tool use                  | -                                 |
 - New model released → tested on benchmarks → "tops benchmark X" is published.
 - For you: knowing benchmarks → better decision on **which LLM** (OpenAI / Anthropic / open source) for your project.
-
-### Application evals: why they're needed
-- In a real LLM app, the **LLM is just one component**. Also:
-  - UI, system prompt, tools / APIs, orchestration code (LangGraph branching, parallel...), guardrails, output parsers, memory / context
-  - RAG: retriever, embedding model, vector DB, reranker
-  - After deploy: monitoring, feedback loop
-- **Smartphone analogy:** a great chip (Snapdragon benchmark score) ≠ a great phone. Camera, OS, battery, screen, sound must also work, and each gets tested.
-  - LLM = the chip (frontier labs test it). The system around it = **your** responsibility.
-- Done at **2 levels:**
-  - **Component level**: is the retriever / embedding model / reranker working?
-  - **System level**: final response quality, latency, cost per token
-- CampusX chatbot questions: answered correctly? course material used? faithful? easy for beginners? hallucination? fast? safe?
-
-## Remember
-- LLM eval = systematic + repeatable + clear criteria.
-- Eval = the **whole testing setup**, not just a metric.
-- Model evals → benchmarks (just learn to read them). Application evals → **your real job** (99% of "LLM evaluation" videos/blogs mean this).
